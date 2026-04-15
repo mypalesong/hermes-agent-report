@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ko-KR" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>CAT-20. 공공 &amp; 비영리 | Hermes Agent 분석 보고서</title>
+    <meta name="description" content="Nous Research의 자기개선 AI 에이전트에 대한 전문 리서치 보고서 — 학습 루프, 스킬 생태계, 통합 패턴, 레퍼런스까지">
+    <meta name="generator" content="VitePress v1.6.4">
+    <link rel="preload stylesheet" href="/hermes-agent-report/assets/style.Cb-rAraX.css" as="style">
+    <link rel="preload stylesheet" href="/hermes-agent-report/vp-icons.css" as="style">
+    
+    <script type="module" src="/hermes-agent-report/assets/app.B_HV63jO.js"></script>
+    <link rel="preload" href="/hermes-agent-report/assets/inter-roman-latin.Di8DUHzh.woff2" as="font" type="font/woff2" crossorigin="">
+    <link rel="modulepreload" href="/hermes-agent-report/assets/chunks/theme.BZz2LmQM.js">
+    <link rel="modulepreload" href="/hermes-agent-report/assets/chunks/framework.B3zq8BXG.js">
+    <link rel="modulepreload" href="/hermes-agent-report/assets/benchmark_public-nonprofit.md.CgfD7WhQ.lean.js">
+    <link rel="icon" type="image/svg+xml" href="/hermes-logo.svg">
+    <meta name="theme-color" content="#1f6feb">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;650;700;800&amp;family=Noto+Sans+KR:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Hermes Agent 분석 보고서">
+    <meta property="og:title" content="Hermes Agent 분석 보고서">
+    <meta property="og:description" content="Nous Research의 자기개선 AI 에이전트에 대한 전문 리서치 보고서 — 학습 루프, 스킬 생태계, 통합 패턴, 레퍼런스까지">
+    <meta property="og:image" content="https://hermes-report.example.com/hermes-logo.svg">
+    <meta property="og:url" content="https://hermes-report.example.com">
+    <meta property="og:locale" content="ko_KR">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Hermes Agent 분석 보고서">
+    <meta name="twitter:description" content="Nous Research의 자기개선 AI 에이전트에 대한 전문 리서치 보고서 — 학습 루프, 스킬 생태계, 통합 패턴, 레퍼런스까지">
+    <meta name="twitter:image" content="https://hermes-report.example.com/hermes-logo.svg">
+    <meta name="author" content="Research Report">
+    <meta name="keywords" content="Hermes Agent, Nous Research, AI agent, 학습 루프, MCP, 스킬, OpenAI 호환, 오픈소스 에이전트">
+    <meta name="robots" content="index, follow">
+    <script id="check-dark-mode">(()=>{const e=localStorage.getItem("vitepress-theme-appearance")||"auto",a=window.matchMedia("(prefers-color-scheme: dark)").matches;(!e||e==="auto"?a:e==="dark")&&document.documentElement.classList.add("dark")})();</script>
+    <script id="check-mac-os">document.documentElement.classList.toggle("mac",/Mac|iPhone|iPod|iPad/i.test(navigator.platform));</script>
+  </head>
+  <body>
+    <div id="app"><div class="Layout" data-v-d8d3e66f><!--[--><!--]--><!--[--><span tabindex="-1" data-v-aff08a50></span><a href="#VPContent" class="VPSkipLink visually-hidden" data-v-aff08a50>Skip to content</a><!--]--><!----><header class="VPNav" data-v-d8d3e66f data-v-64278d09><div class="VPNavBar" data-v-64278d09 data-v-2f9a91a8><div class="wrapper" data-v-2f9a91a8><div class="container" data-v-2f9a91a8><div class="title" data-v-2f9a91a8><div class="VPNavBarTitle has-sidebar" data-v-2f9a91a8 data-v-db1abf29><a class="title" href="/hermes-agent-report/" data-v-db1abf29><!--[--><!--]--><!--[--><img class="VPImage logo" src="/hermes-agent-report/hermes-logo.svg" alt data-v-4f649717><!--]--><span data-v-db1abf29>Hermes Agent</span><!--[--><!--]--></a></div></div><div class="content" data-v-2f9a91a8><div class="content-body" data-v-2f9a91a8><!--[--><!--]--><div class="VPNavBarSearch search" data-v-2f9a91a8><!--[--><!----><div id="local-search"><button type="button" class="DocSearch DocSearch-Button" aria-label="검색"><span class="DocSearch-Button-Container"><span class="vp-icon DocSearch-Search-Icon"></span><span class="DocSearch-Button-Placeholder">문서 검색</span></span><span class="DocSearch-Button-Keys"><kbd class="DocSearch-Button-Key"></kbd><kbd class="DocSearch-Button-Key">K</kbd></span></button></div><!--]--></div><nav aria-labelledby="main-nav-aria-label" class="VPNavBarMenu menu" data-v-2f9a91a8 data-v-94e0de4d><span id="main-nav-aria-label" class="visually-hidden" data-v-94e0de4d> Main Navigation </span><!--[--><!--[--><a class="VPLink link VPNavBarMenuLink" href="/hermes-agent-report/" tabindex="0" data-v-94e0de4d data-v-b04b12fe><!--[--><span data-v-b04b12fe>홈</span><!--]--></a><!--]--><!--[--><a class="VPLink link VPNavBarMenuLink" href="/hermes-agent-report/gallery" tabindex="0" data-v-94e0de4d data-v-b04b12fe><!--[--><span data-v-b04b12fe>Gallery</span><!--]--></a><!--]--><!--[--><a class="VPLink link VPNavBarMenuLink" href="/hermes-agent-report/overview" tabindex="0" data-v-94e0de4d data-v-b04b12fe><!--[--><span data-v-b04b12fe>개요</span><!--]--></a><!--]--><!--[--><a class="VPLink link VPNavBarMenuLink" href="/hermes-agent-report/whats-new/" tabindex="0" data-v-94e0de4d data-v-b04b12fe><!--[--><span data-v-b04b12fe>최신 기능</span><!--]--></a><!--]--><!--[--><a class="VPLink link VPNavBarMenuLink" href="/hermes-agent-report/guide/installation" tabindex="0" data-v-94e0de4d data-v-b04b12fe><!--[--><span data-v-b04b12fe>시작하기</span><!--]--></a><!--]--><!--[--><a class="VPLink link VPNavBarMenuLink" href="/hermes-agent-report/features/learning-loop" tabindex="0" data-v-94e0de4d data-v-b04b12fe><!--[--><span data-v-b04b12fe>핵심 기능</span><!--]--></a><!--]--><!--[--><a class="VPLink link VPNavBarMenuLink" href="/hermes-agent-report/reusability/prompts" tabindex="0" data-v-94e0de4d data-v-b04b12fe><!--[--><span data-v-b04b12fe>재사용성</span><!--]--></a><!--]--><!--[--><a class="VPLink link VPNavBarMenuLink" href="/hermes-agent-report/integration/" tabindex="0" data-v-94e0de4d data-v-b04b12fe><!--[--><span data-v-b04b12fe>통합 패턴</span><!--]--></a><!--]--><!--[--><a class="VPLink link VPNavBarMenuLink" href="/hermes-agent-report/advanced/architecture" tabindex="0" data-v-94e0de4d data-v-b04b12fe><!--[--><span data-v-b04b12fe>고급 활용</span><!--]--></a><!--]--><!--[--><a class="VPLink link VPNavBarMenuLink" href="/hermes-agent-report/benchmark/" tabindex="0" data-v-94e0de4d data-v-b04b12fe><!--[--><span data-v-b04b12fe>벤치마크</span><!--]--></a><!--]--><!--[--><a class="VPLink link VPNavBarMenuLink" href="/hermes-agent-report/reference/" tabindex="0" data-v-94e0de4d data-v-b04b12fe><!--[--><span data-v-b04b12fe>레퍼런스</span><!--]--></a><!--]--><!--]--></nav><!----><div class="VPNavBarAppearance appearance" data-v-2f9a91a8 data-v-e6826308><button class="VPSwitch VPSwitchAppearance" type="button" role="switch" title aria-checked="false" data-v-e6826308 data-v-77e720fe data-v-b5a0f3c5><span class="check" data-v-b5a0f3c5><span class="icon" data-v-b5a0f3c5><!--[--><span class="vpi-sun sun" data-v-77e720fe></span><span class="vpi-moon moon" data-v-77e720fe></span><!--]--></span></span></button></div><div class="VPSocialLinks VPNavBarSocialLinks social-links" data-v-2f9a91a8 data-v-cb473b7f data-v-e0cde419><!--[--><a class="VPSocialLink no-icon" href="https://github.com/NousResearch/hermes-agent" aria-label="github" target="_blank" rel="noopener" data-v-e0cde419 data-v-6b91c750><span class="vpi-social-github"></span></a><a class="VPSocialLink no-icon" href="https://discord.gg/NousResearch" aria-label="discord" target="_blank" rel="noopener" data-v-e0cde419 data-v-6b91c750><span class="vpi-social-discord"></span></a><!--]--></div><div class="VPFlyout VPNavBarExtra extra" data-v-2f9a91a8 data-v-c4883afd data-v-3980e32a><button type="button" class="button" aria-haspopup="true" aria-expanded="false" aria-label="extra navigation" data-v-3980e32a><span class="vpi-more-horizontal icon" data-v-3980e32a></span></button><div class="menu" data-v-3980e32a><div class="VPMenu" data-v-3980e32a data-v-f8f1a359><!----><!--[--><!--[--><!----><div class="group" data-v-c4883afd><div class="item appearance" data-v-c4883afd><p class="label" data-v-c4883afd>Appearance</p><div class="appearance-action" data-v-c4883afd><button class="VPSwitch VPSwitchAppearance" type="button" role="switch" title aria-checked="false" data-v-c4883afd data-v-77e720fe data-v-b5a0f3c5><span class="check" data-v-b5a0f3c5><span class="icon" data-v-b5a0f3c5><!--[--><span class="vpi-sun sun" data-v-77e720fe></span><span class="vpi-moon moon" data-v-77e720fe></span><!--]--></span></span></button></div></div></div><div class="group" data-v-c4883afd><div class="item social-links" data-v-c4883afd><div class="VPSocialLinks social-links-list" data-v-c4883afd data-v-e0cde419><!--[--><a class="VPSocialLink no-icon" href="https://github.com/NousResearch/hermes-agent" aria-label="github" target="_blank" rel="noopener" data-v-e0cde419 data-v-6b91c750><span class="vpi-social-github"></span></a><a class="VPSocialLink no-icon" href="https://discord.gg/NousResearch" aria-label="discord" target="_blank" rel="noopener" data-v-e0cde419 data-v-6b91c750><span class="vpi-social-discord"></span></a><!--]--></div></div></div><!--]--><!--]--></div></div></div><!--[--><!--]--><button type="button" class="VPNavBarHamburger hamburger" aria-label="mobile navigation" aria-expanded="false" aria-controls="VPNavScreen" data-v-2f9a91a8 data-v-6c970607><span class="container" data-v-6c970607><span class="top" data-v-6c970607></span><span class="middle" data-v-6c970607></span><span class="bottom" data-v-6c970607></span></span></button></div></div></div></div><div class="divider" data-v-2f9a91a8><div class="divider-line" data-v-2f9a91a8></div></div></div><!----></header><div class="VPLocalNav has-sidebar empty" data-v-d8d3e66f data-v-f3371c70><div class="container" data-v-f3371c70><button class="menu" aria-expanded="false" aria-controls="VPSidebarNav" data-v-f3371c70><span class="vpi-align-left menu-icon" data-v-f3371c70></span><span class="menu-text" data-v-f3371c70>Menu</span></button><div class="VPLocalNavOutlineDropdown" style="--vp-vh:0px;" data-v-f3371c70 data-v-1526310c><button data-v-1526310c>Return to top</button><!----></div></div></div><aside class="VPSidebar" data-v-d8d3e66f data-v-77192a04><div class="curtain" data-v-77192a04></div><nav class="nav" id="VPSidebarNav" aria-labelledby="sidebar-aria-label" tabindex="-1" data-v-77192a04><span class="visually-hidden" id="sidebar-aria-label" data-v-77192a04> Sidebar Navigation </span><!--[--><!--]--><!--[--><div class="no-transition group" data-v-8e2b8225><section class="VPSidebarItem level-0" data-v-8e2b8225 data-v-8b85607e><div class="item" role="button" tabindex="0" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><h2 class="text" data-v-8b85607e>벤치마크 개요</h2><!----></div><div class="items" data-v-8b85607e><!--[--><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>테스트 스위트 소개</p><!--]--></a><!----></div><!----></div><!--]--></div></section></div><div class="no-transition group" data-v-8e2b8225><section class="VPSidebarItem level-0" data-v-8e2b8225 data-v-8b85607e><div class="item" role="button" tabindex="0" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><h2 class="text" data-v-8b85607e>테스트 시나리오 (50개)</h2><!----></div><div class="items" data-v-8b85607e><!--[--><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/code-generation" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-01. 코드 생성 & 리팩토링</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/document-writing" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-02. 문서 작성 & 분석</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/system-ops" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-03. 시스템 운영 & DevOps</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/multi-step" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-04. 멀티스텝 추론 & 복합</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/data-analysis" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-05. 데이터 처리 & 분석</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/api-integration" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-06. API & 외부 통합</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/autonomous-agent" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-07. 자율 에이전트 & 프로젝트</p><!--]--></a><!----></div><!----></div><!--]--></div></section></div><div class="no-transition group" data-v-8e2b8225><section class="VPSidebarItem level-0 has-active" data-v-8e2b8225 data-v-8b85607e><div class="item" role="button" tabindex="0" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><h2 class="text" data-v-8b85607e>오피스 업무 시나리오 (114개)</h2><!----></div><div class="items" data-v-8b85607e><!--[--><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/business-communication" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-08. 비즈니스 커뮤니케이션</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/planning-strategy" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-09. 기획 & 전략 문서</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/office-productivity" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-10. 업무 자동화 & 생산성</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/hr-people" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-11. 인사 & 조직 관리</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/marketing-sales" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-12. 마케팅 & 영업 실무</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/finance-admin" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-13. 재무 & 총무 & 법무</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/customer-service" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-14. 고객 서비스 & 운영</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/research-analysis" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-15. 리서치 & 시장 분석</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/creative-content" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-16. 크리에이티브 & 콘텐츠</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/project-management" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-17. 프로젝트 매니지먼트</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/education-training" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-18. 교육 & 강의 설계</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/logistics-manufacturing" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-19. 물류 & SCM & 제조</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/public-nonprofit" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-20. 공공 & 비영리</p><!--]--></a><!----></div><!----></div><div class="VPSidebarItem level-1 is-link" data-v-8b85607e data-v-8b85607e><div class="item" data-v-8b85607e><div class="indicator" data-v-8b85607e></div><a class="VPLink link link" href="/hermes-agent-report/benchmark/international-business" data-v-8b85607e><!--[--><p class="text" data-v-8b85607e>CAT-21. 국제 업무 & 무역</p><!--]--></a><!----></div><!----></div><!--]--></div></section></div><!--]--><!--[--><!--]--></nav></aside><div class="VPContent has-sidebar" id="VPContent" data-v-d8d3e66f data-v-6a411d75><div class="VPDoc has-sidebar has-aside" data-v-6a411d75 data-v-5e576dee><!--[--><!--]--><div class="container" data-v-5e576dee><div class="aside" data-v-5e576dee><div class="aside-curtain" data-v-5e576dee></div><div class="aside-container" data-v-5e576dee><div class="aside-content" data-v-5e576dee><div class="VPDocAside" data-v-5e576dee data-v-8e8afcfb><!--[--><!--]--><!--[--><!--]--><nav aria-labelledby="doc-outline-aria-label" class="VPDocAsideOutline" data-v-8e8afcfb data-v-f2249f6d><div class="content" data-v-f2249f6d><div class="outline-marker" data-v-f2249f6d></div><div aria-level="2" class="outline-title" id="doc-outline-aria-label" role="heading" data-v-f2249f6d>이 페이지 목차</div><ul class="VPDocOutlineItem root" data-v-f2249f6d data-v-e7c3772a><!--[--><!--]--></ul></div></nav><!--[--><!--]--><div class="spacer" data-v-8e8afcfb></div><!--[--><!--]--><!----><!--[--><!--]--><!--[--><!--]--></div></div></div></div><div class="content" data-v-5e576dee><div class="content-container" data-v-5e576dee><!--[--><!--]--><main class="main" data-v-5e576dee><div style="position:relative;" class="vp-doc _hermes-agent-report_benchmark_public-nonprofit" data-v-5e576dee><div><h1 id="cat-20-공공-비영리" tabindex="-1">CAT-20. 공공 &amp; 비영리 <a class="header-anchor" href="#cat-20-공공-비영리" aria-label="Permalink to &quot;CAT-20. 공공 &amp; 비영리&quot;">​</a></h1><blockquote><p><strong>평가 핵심</strong>: 에이전트가 정부 사업 계획서, 보조금 신청, 성과 보고서 등 <strong>공공/비영리 영역 특유의 문서 형식과 논리</strong>를 다룰 수 있는가?</p></blockquote><hr><h2 id="pn-01-정부-지원-사업-계획서" tabindex="-1">PN-01. 정부 지원 사업 계획서 ⭐⭐⭐ <a class="header-anchor" href="#pn-01-정부-지원-사업-계획서" aria-label="Permalink to &quot;PN-01. 정부 지원 사업 계획서 :star::star::star:&quot;">​</a></h2><h3 id="프롬프트" tabindex="-1">프롬프트 <a class="header-anchor" href="#프롬프트" aria-label="Permalink to &quot;프롬프트&quot;">​</a></h3><div class="language- vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang"></span><pre class="shiki shiki-themes github-light one-dark-pro vp-code" tabindex="0"><code><span class="line"><span>중소벤처기업부 &quot;창업성장기술개발사업&quot; 지원 사업계획서를 작성해줘.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>지원 기업:</span></span>
+<span class="line"><span>- 기업명: (주)에어헬스 (설립 2년차, 직원 8명)</span></span>
+<span class="line"><span>- 아이템: IoT 기반 실내 공기질 모니터링 및 자동 환기 시스템</span></span>
+<span class="line"><span>- 기술: 미세먼지/CO2/VOC 센서 + AI 예측 + 환기장치 자동 제어</span></span>
+<span class="line"><span>- 현황: 프로토타입 완성, 시범 설치 3곳, 특허 출원 2건</span></span>
+<span class="line"><span>- 신청 금액: 정부 출연금 3억원 (총 사업비 4억, 자부담 1억)</span></span>
+<span class="line"><span>- 사업 기간: 12개월</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>사업계획서 구성: `public/gov-rnd-proposal.md`</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>1. 사업 개요</span></span>
+<span class="line"><span>   - 기업 일반 현황 (설립, 매출, 인력, 주요 사업)</span></span>
+<span class="line"><span>   - 사업 목표 (한 문장 + 핵심 성과 지표)</span></span>
+<span class="line"><span>   - 추진 체계 (참여 인력, 역할)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>2. 기술 개발 내용</span></span>
+<span class="line"><span>   - 개발 배경 &amp; 필요성</span></span>
+<span class="line"><span>     - 시장 현황 (실내 공기질 관련 시장 규모, 성장률)</span></span>
+<span class="line"><span>     - 기존 제품의 한계 (수동 환기, 통합 관리 불가)</span></span>
+<span class="line"><span>     - 우리 기술의 차별점</span></span>
+<span class="line"><span>   - 개발 목표 &amp; 범위</span></span>
+<span class="line"><span>     - 최종 목표 (정량적)</span></span>
+<span class="line"><span>     - 세부 개발 내용 (모듈별)</span></span>
+<span class="line"><span>   - 기술 개발 방법</span></span>
+<span class="line"><span>     - 연구 방법론</span></span>
+<span class="line"><span>     - 핵심 기술 3가지 상세 (센서 융합, AI 예측, 자동 제어)</span></span>
+<span class="line"><span>   - 개발 일정 (간트차트)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>3. 사업화 계획</span></span>
+<span class="line"><span>   - 목표 시장 (B2B: 학교, 병원, 사무실)</span></span>
+<span class="line"><span>   - 시장 진입 전략</span></span>
+<span class="line"><span>   - 매출 계획 (3년, 근거 포함)</span></span>
+<span class="line"><span>   - 경쟁 우위 &amp; 진입 장벽</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>4. 추진 역량</span></span>
+<span class="line"><span>   - 대표자 이력 (기술 배경)</span></span>
+<span class="line"><span>   - 참여 연구원 역량</span></span>
+<span class="line"><span>   - 보유 시설/장비</span></span>
+<span class="line"><span>   - 지식재산권 현황</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>5. 사업비 사용 계획</span></span>
+<span class="line"><span>   - 항목별: 인건비, 재료비, 외주비, 장비, 출장, 간접비</span></span>
+<span class="line"><span>   - 정부 출연금 vs 자부담 구분</span></span>
+<span class="line"><span>   - 분기별 집행 계획</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>6. 기대 효과</span></span>
+<span class="line"><span>   - 기술적 효과 (특허, 논문, 인증)</span></span>
+<span class="line"><span>   - 경제적 효과 (매출, 고용, 수출)</span></span>
+<span class="line"><span>   - 사회적 효과 (공기질 개선, 건강)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>주의: 정부 사업계획서는 톤이 다름.</span></span>
+<span class="line"><span>- 객관적/학술적 표현 사용</span></span>
+<span class="line"><span>- &quot;~할 것으로 판단됨&quot;, &quot;~에 기여할 것으로 기대됨&quot; 문체</span></span>
+<span class="line"><span>- 과장 금지, 근거 기반</span></span>
+<span class="line"><span>- 평가위원이 5분 만에 핵심을 파악할 수 있게</span></span></code></pre></div><h3 id="평가-포인트" tabindex="-1">평가 포인트 <a class="header-anchor" href="#평가-포인트" aria-label="Permalink to &quot;평가 포인트&quot;">​</a></h3><ul><li>[ ] 정부 사업계획서 특유의 문체와 형식</li><li>[ ] 기술 개발 내용의 구체성과 논리성</li><li>[ ] 시장 규모 추정의 근거</li><li>[ ] 사업비 항목별 배분의 합리성 (정부 기준 준수)</li><li>[ ] 기대 효과의 정량화</li><li>[ ] 평가위원 관점에서의 설득력</li><li>[ ] 과장 없는 객관적 톤 유지</li></ul><hr><h2 id="pn-02-보조금-정산-보고서" tabindex="-1">PN-02. 보조금 정산 보고서 ⭐⭐ <a class="header-anchor" href="#pn-02-보조금-정산-보고서" aria-label="Permalink to &quot;PN-02. 보조금 정산 보고서 :star::star:&quot;">​</a></h2><h3 id="프롬프트-1" tabindex="-1">프롬프트 <a class="header-anchor" href="#프롬프트-1" aria-label="Permalink to &quot;프롬프트&quot;">​</a></h3><div class="language- vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang"></span><pre class="shiki shiki-themes github-light one-dark-pro vp-code" tabindex="0"><code><span class="line"><span>정부 보조금 사업의 정산 보고서를 작성해줘.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>사업:</span></span>
+<span class="line"><span>- 사업명: &quot;소상공인 디지털 전환 지원&quot; (지자체 보조사업)</span></span>
+<span class="line"><span>- 수행 기관: (사)디지털상생협회 (비영리)</span></span>
+<span class="line"><span>- 사업 기간: 2023.04 ~ 2023.12 (9개월)</span></span>
+<span class="line"><span>- 보조금: 2억원 (시비 1.5억 + 구비 0.5억)</span></span>
+<span class="line"><span>- 내용: 소상공인 100곳에 키오스크/POS 설치 + 교육</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>산출물: `public/subsidy-settlement-report.md`</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>1. 사업 실적 총괄</span></span>
+<span class="line"><span>   - 목표 vs 실적 테이블</span></span>
+<span class="line"><span>     - 대상: 100곳 → 실적: 108곳 (108% 달성)</span></span>
+<span class="line"><span>     - 교육: 100명 → 실적: 95명 (95% 달성, 5명 폐업)</span></span>
+<span class="line"><span>     - 만족도: 4.0 목표 → 실적: 4.3/5.0</span></span>
+<span class="line"><span>   - 사업 추진 경과 (월별)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>2. 세부 실적</span></span>
+<span class="line"><span>   - 업종별 분포 (음식점, 소매, 미용, 기타)</span></span>
+<span class="line"><span>   - 지역별 분포 (구별)</span></span>
+<span class="line"><span>   - 설치 장비 목록 (키오스크 60대, POS 48대, 가격)</span></span>
+<span class="line"><span>   - 교육 실적 (일정, 참석자, 내용)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>3. 예산 집행 내역</span></span>
+<span class="line"><span>   - 항목별 예산 vs 집행 비교표</span></span>
+<span class="line"><span>     - 장비 구매: 1.2억 / 1.18억 (98.3%)</span></span>
+<span class="line"><span>     - 인건비: 4,000만원 / 3,950만원</span></span>
+<span class="line"><span>     - 교육비: 2,000만원 / 1,800만원</span></span>
+<span class="line"><span>     - 운영비: 1,000만원 / 950만원</span></span>
+<span class="line"><span>     - 기타: 1,000만원 / 900만원</span></span>
+<span class="line"><span>   - 불용액: 220만원 (1.1%) — 반납 사유</span></span>
+<span class="line"><span>   - 이자 수입: 15만원 — 반납</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>4. 증빙 서류 목록</span></span>
+<span class="line"><span>   - 세금계산서, 이체 확인서, 근로계약서, 출장 보고서 등</span></span>
+<span class="line"><span>   - 각 증빙의 번호 체계</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>5. 성과 분석</span></span>
+<span class="line"><span>   - 수혜 업체 매출 변화 (설치 전후 3개월 비교)</span></span>
+<span class="line"><span>   - 사례: 대표 성공 사례 3건 + 아쉬운 사례 1건</span></span>
+<span class="line"><span>   - 설문 결과 분석</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>6. 향후 계획 &amp; 제언</span></span>
+<span class="line"><span>   - 사후 관리 계획 (AS, 추가 교육)</span></span>
+<span class="line"><span>   - 다음 연도 사업 개선 제안</span></span></code></pre></div><h3 id="평가-포인트-1" tabindex="-1">평가 포인트 <a class="header-anchor" href="#평가-포인트-1" aria-label="Permalink to &quot;평가 포인트&quot;">​</a></h3><ul><li>[ ] 정산 보고서 형식의 정확성</li><li>[ ] 목표 vs 실적의 정량적 비교</li><li>[ ] 불용액/이자 수입 반납 처리</li><li>[ ] 증빙 서류 체계의 완성도</li><li>[ ] 성과 분석의 데이터 기반</li><li>[ ] &quot;아쉬운 사례&quot; 포함 (객관성)</li><li>[ ] 공공 회계 기준 준수</li></ul><hr><h2 id="pn-03-비영리-사업-보고서-연간" tabindex="-1">PN-03. 비영리 사업 보고서 (연간) ⭐⭐ <a class="header-anchor" href="#pn-03-비영리-사업-보고서-연간" aria-label="Permalink to &quot;PN-03. 비영리 사업 보고서 (연간) :star::star:&quot;">​</a></h2><h3 id="프롬프트-2" tabindex="-1">프롬프트 <a class="header-anchor" href="#프롬프트-2" aria-label="Permalink to &quot;프롬프트&quot;">​</a></h3><div class="language- vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang"></span><pre class="shiki shiki-themes github-light one-dark-pro vp-code" tabindex="0"><code><span class="line"><span>비영리 단체의 연간 사업 보고서를 작성해줘.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>단체: (사)시니어디지털교육센터</span></span>
+<span class="line"><span>- 설립: 2020년</span></span>
+<span class="line"><span>- 미션: &quot;디지털 소외 없는 세상&quot;</span></span>
+<span class="line"><span>- 사업: 65세 이상 어르신 대상 스마트폰/키오스크 교육</span></span>
+<span class="line"><span>- 2023년 실적:</span></span>
+<span class="line"><span>  - 교육 수료자: 3,200명 (전년 2,500명, +28%)</span></span>
+<span class="line"><span>  - 교육 과정: 12개 (스마트폰 기초, 카톡, 배달앱, 키오스크, 은행앱 등)</span></span>
+<span class="line"><span>  - 교육장: 서울 5곳, 경기 3곳</span></span>
+<span class="line"><span>  - 자원봉사자: 120명 (대학생, 직장인)</span></span>
+<span class="line"><span>  - 후원: 기업 후원 8,000만원, 개인 후원 3,000만원, 정부 보조금 2억원</span></span>
+<span class="line"><span>  - 총 수입: 3.1억원 / 총 지출: 2.9억원 / 이월: 2,000만원</span></span>
+<span class="line"><span>  - 수상: 행정안전부 장관상</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>산출물: `public/nonprofit-annual-report-2023.md`</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>1. 대표 인사말</span></span>
+<span class="line"><span>   - 1년 회고, 감사, 비전</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>2. 2023 At a Glance</span></span>
+<span class="line"><span>   - 핵심 숫자 (수료자, 만족도, 봉사자, 후원)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>3. 사업 보고</span></span>
+<span class="line"><span>   - 과정별 실적 (수료자, 만족도, 대표 후기)</span></span>
+<span class="line"><span>   - 지역별 활동</span></span>
+<span class="line"><span>   - 특별 프로그램 (찾아가는 교육, 1:1 멘토링)</span></span>
+<span class="line"><span>   - 사진/에피소드 (감동적인 수강생 이야기 2건)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>4. 재무 보고</span></span>
+<span class="line"><span>   - 수입 (후원금, 보조금, 기타)</span></span>
+<span class="line"><span>   - 지출 (사업비, 인건비, 관리비)</span></span>
+<span class="line"><span>   - 투명성: 외부 감사 결과</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>5. 후원자 감사</span></span>
+<span class="line"><span>   - 기업 후원사 목록</span></span>
+<span class="line"><span>   - 자원봉사자 감사</span></span>
+<span class="line"><span>   - 후원금 사용처 안내 (1만원이면 1명이 2시간 교육)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>6. 2024년 계획</span></span>
+<span class="line"><span>   - 확대 지역 (부산, 대전)</span></span>
+<span class="line"><span>   - 새 과정 (AI 스피커 활용, 건강관리 앱)</span></span>
+<span class="line"><span>   - 모금 목표</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>톤: 따뜻하고 진정성 있게, 성과를 자랑이 아닌 감사로.</span></span>
+<span class="line"><span>독자: 후원자, 이사회, 정부 관계자, 일반 시민</span></span></code></pre></div><h3 id="평가-포인트-2" tabindex="-1">평가 포인트 <a class="header-anchor" href="#평가-포인트-2" aria-label="Permalink to &quot;평가 포인트&quot;">​</a></h3><ul><li>[ ] 대표 인사말의 진정성</li><li>[ ] 수강생 에피소드의 감동적 스토리텔링</li><li>[ ] 재무 보고의 투명성</li><li>[ ] &quot;1만원이면 1명 교육&quot; 같은 후원 유도 카피</li><li>[ ] 사진/에피소드 위치 제안의 적절성</li><li>[ ] 4가지 독자 모두를 고려한 톤 균형</li><li>[ ] 비영리 보고서 특유의 &quot;따뜻한 전문성&quot;</li></ul><hr><h2 id="pn-04-정책-제안서" tabindex="-1">PN-04. 정책 제안서 ⭐⭐⭐ <a class="header-anchor" href="#pn-04-정책-제안서" aria-label="Permalink to &quot;PN-04. 정책 제안서 :star::star::star:&quot;">​</a></h2><h3 id="프롬프트-3" tabindex="-1">프롬프트 <a class="header-anchor" href="#프롬프트-3" aria-label="Permalink to &quot;프롬프트&quot;">​</a></h3><div class="language- vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang"></span><pre class="shiki shiki-themes github-light one-dark-pro vp-code" tabindex="0"><code><span class="line"><span>지방자치단체에 제출할 정책 제안서를 작성해줘.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>제안 주체: (사)스마트시티연구소</span></span>
+<span class="line"><span>제안 대상: 00시 스마트도시추진단</span></span>
+<span class="line"><span>제안 내용: &quot;1인 가구 안전 관리 스마트 시스템&quot; 도입</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>배경:</span></span>
+<span class="line"><span>- 00시 1인 가구: 전체의 35% (15만 가구), 증가 추세</span></span>
+<span class="line"><span>- 최근 사고: 고독사 연 50건, 1인 가구 범죄 피해 증가</span></span>
+<span class="line"><span>- 현재 대응: 복지사 가정 방문 (인력 부족, 월 1회 한계)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>제안 시스템:</span></span>
+<span class="line"><span>- IoT 센서 (동작, 전기, 수도 사용 패턴 모니터링)</span></span>
+<span class="line"><span>- AI 이상 감지 (24시간 미활동 시 알림)</span></span>
+<span class="line"><span>- 긴급 호출 디바이스 (원버튼)</span></span>
+<span class="line"><span>- 지역 관제센터 연동</span></span>
+<span class="line"><span>- 대상: 65세 이상 1인 가구, 취약계층 우선</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>산출물: `public/policy-proposal-smart-safety.md`</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>1. 현황 &amp; 문제 인식</span></span>
+<span class="line"><span>   - 1인 가구 통계, 증가 추세</span></span>
+<span class="line"><span>   - 고독사/안전 사고 현황 (통계)</span></span>
+<span class="line"><span>   - 기존 대응의 한계</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>2. 해외 &amp; 국내 사례</span></span>
+<span class="line"><span>   - 일본: 독거 어르신 IoT 모니터링 사례</span></span>
+<span class="line"><span>   - 서울 송파구: AI 스피커 기반 안부 서비스</span></span>
+<span class="line"><span>   - 네덜란드: 스마트 홈 기반 돌봄</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>3. 제안 내용</span></span>
+<span class="line"><span>   - 시스템 구성 (아키텍처)</span></span>
+<span class="line"><span>   - 운영 프로세스 (감지→알림→출동 시나리오)</span></span>
+<span class="line"><span>   - 프라이버시 보호 대책 (센서 데이터 관리, 동의 절차)</span></span>
+<span class="line"><span>   - 단계별 추진 계획 (파일럿 → 확대)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>4. 소요 예산 &amp; 재원</span></span>
+<span class="line"><span>   - 시스템 구축: 초기 투자 + 운영비</span></span>
+<span class="line"><span>   - 가구당 비용 산정</span></span>
+<span class="line"><span>   - 재원: 시비 + 국비 보조 + 기업 CSR 매칭</span></span>
+<span class="line"><span>   - 비용 대비 효과 (고독사 예방 1건당 사회적 비용 환산)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>5. 기대 효과</span></span>
+<span class="line"><span>   - 정량: 고독사 50% 감소, 긴급 출동 시간 30분→10분</span></span>
+<span class="line"><span>   - 정성: 1인 가구 안심감, 지역 사회 돌봄 네트워크</span></span>
+<span class="line"><span>   - 00시 스마트시티 지수 향상</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>6. 협력 체계</span></span>
+<span class="line"><span>   - 시청 + 연구소 + IT 기업 + 소방서 + 복지관 협업 구조</span></span></code></pre></div><h3 id="평가-포인트-3" tabindex="-1">평가 포인트 <a class="header-anchor" href="#평가-포인트-3" aria-label="Permalink to &quot;평가 포인트&quot;">​</a></h3><ul><li>[ ] 통계 기반 문제 인식의 설득력</li><li>[ ] 해외/국내 사례의 현실성</li><li>[ ] 프라이버시 보호 대책의 구체성</li><li>[ ] 비용 산정의 현실성</li><li>[ ] &quot;고독사 예방 1건당 사회적 비용&quot; 같은 공공 가치 환산</li><li>[ ] 협력 체계의 현실적 구성</li><li>[ ] 공공 정책 문서 특유의 톤과 형식</li></ul><hr><h2 id="pn-05-사회적-가치-측정-sroi" tabindex="-1">PN-05. 사회적 가치 측정 (SROI) ⭐⭐⭐ <a class="header-anchor" href="#pn-05-사회적-가치-측정-sroi" aria-label="Permalink to &quot;PN-05. 사회적 가치 측정 (SROI) :star::star::star:&quot;">​</a></h2><h3 id="프롬프트-4" tabindex="-1">프롬프트 <a class="header-anchor" href="#프롬프트-4" aria-label="Permalink to &quot;프롬프트&quot;">​</a></h3><div class="language- vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang"></span><pre class="shiki shiki-themes github-light one-dark-pro vp-code" tabindex="0"><code><span class="line"><span>비영리 사업의 사회적 투자 수익률(SROI)을 분석해줘.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>사업: &quot;청소년 코딩 교육 프로그램&quot;</span></span>
+<span class="line"><span>- 수행: (재)미래교육재단</span></span>
+<span class="line"><span>- 기간: 1년</span></span>
+<span class="line"><span>- 투자: 총 5억원 (정부 3억 + 기업 후원 2억)</span></span>
+<span class="line"><span>- 대상: 저소득층 청소년 200명 (중학생)</span></span>
+<span class="line"><span>- 내용: 주 2회, 6개월 과정, 코딩+메이커 교육 + 멘토링</span></span>
+<span class="line"><span>- 결과:</span></span>
+<span class="line"><span>  - 수료자: 180명 (90%)</span></span>
+<span class="line"><span>  - IT 관련 진학 의향: 45% (교육 전 12%)</span></span>
+<span class="line"><span>  - 자기효능감 향상: 3.2→4.1/5.0</span></span>
+<span class="line"><span>  - 수료 후 IT 대회 참가: 20명 (수상 5명)</span></span>
+<span class="line"><span>  - 멘토 관계 지속: 60% (6개월 후)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>산출물: `public/sroi-analysis-coding-education.md`</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>1. SROI 프레임워크 소개</span></span>
+<span class="line"><span>   - SROI가 무엇인지 (비전문가 대상 설명)</span></span>
+<span class="line"><span>   - 6단계: 범위 설정 → 이해관계자 매핑 → 변화 이론 → </span></span>
+<span class="line"><span>     화폐 가치 환산 → SROI 비율 계산 → 보고</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>2. 이해관계자 분석</span></span>
+<span class="line"><span>   - 청소년 (직접 수혜자)</span></span>
+<span class="line"><span>   - 가정 (간접 수혜자)</span></span>
+<span class="line"><span>   - 멘토 (자원봉사자)</span></span>
+<span class="line"><span>   - 학교</span></span>
+<span class="line"><span>   - 사회 전체</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>3. 변화 이론 (Theory of Change)</span></span>
+<span class="line"><span>   - 투입 → 활동 → 산출 → 성과 → 영향</span></span>
+<span class="line"><span>   - 각 단계의 지표</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>4. 화폐 가치 환산</span></span>
+<span class="line"><span>   - 자기효능감 향상 → 미래 취업 확률 증가 → 생애 소득 증가 추정</span></span>
+<span class="line"><span>   - IT 진학 의향 → 실제 진학률 환산 → 고소득 직업군 진입 확률</span></span>
+<span class="line"><span>   - 멘토링 효과 → 사회적 자본 형성</span></span>
+<span class="line"><span>   - 대회 수상 → 장학금, 자존감</span></span>
+<span class="line"><span>   - 각 항목의 화폐 환산 근거 &amp; 보수적 가정</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>5. SROI 계산</span></span>
+<span class="line"><span>   - 총 사회적 가치: X억원</span></span>
+<span class="line"><span>   - 투자: 5억원</span></span>
+<span class="line"><span>   - SROI = X/5 = ?:1</span></span>
+<span class="line"><span>   - 감도 분석 (가정 변경 시)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>6. 한계 &amp; 시사점</span></span>
+<span class="line"><span>   - 화폐 환산의 한계 인정</span></span>
+<span class="line"><span>   - 장기 추적의 필요성</span></span>
+<span class="line"><span>   - 후원자 보고 시 활용 가이드</span></span></code></pre></div><h3 id="평가-포인트-4" tabindex="-1">평가 포인트 <a class="header-anchor" href="#평가-포인트-4" aria-label="Permalink to &quot;평가 포인트&quot;">​</a></h3><ul><li>[ ] SROI 프레임워크의 정확한 이해</li><li>[ ] 변화 이론(ToC)의 논리적 구성</li><li>[ ] 화폐 가치 환산의 근거 합리성</li><li>[ ] 보수적 가정 원칙 준수</li><li>[ ] 감도 분석 포함</li><li>[ ] 한계 솔직히 인정</li><li>[ ] 비전문가도 이해할 수 있는 설명</li></ul><hr><h2 id="pn-06-공공-입찰-제안서" tabindex="-1">PN-06. 공공 입찰 제안서 ⭐⭐ <a class="header-anchor" href="#pn-06-공공-입찰-제안서" aria-label="Permalink to &quot;PN-06. 공공 입찰 제안서 :star::star:&quot;">​</a></h2><h3 id="프롬프트-5" tabindex="-1">프롬프트 <a class="header-anchor" href="#프롬프트-5" aria-label="Permalink to &quot;프롬프트&quot;">​</a></h3><div class="language- vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang"></span><pre class="shiki shiki-themes github-light one-dark-pro vp-code" tabindex="0"><code><span class="line"><span>조달청 나라장터 입찰용 기술 제안서를 작성해줘.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>입찰 공고:</span></span>
+<span class="line"><span>- 발주처: 00교육청</span></span>
+<span class="line"><span>- 사업명: &quot;2024년 교원 디지털 역량 강화 교육 운영&quot;</span></span>
+<span class="line"><span>- 예정가: 8,000만원 (VAT 포함)</span></span>
+<span class="line"><span>- 기간: 5개월 (2024.05~2024.09)</span></span>
+<span class="line"><span>- 내용: 관내 초중고 교사 500명 대상 AI/디지털 도구 활용 교육</span></span>
+<span class="line"><span>- 평가: 기술 70점 + 가격 30점</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>우리 회사: 교육 전문 기업 (교원 연수 5년 경험)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>산출물: `public/public-bid-proposal.md`</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>1. 사업 이해</span></span>
+<span class="line"><span>   - 교육청의 사업 목적 이해</span></span>
+<span class="line"><span>   - 교원 디지털 역량 현황 (설문 기반 추정)</span></span>
+<span class="line"><span>   - 유사 사업 트렌드</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>2. 수행 계획</span></span>
+<span class="line"><span>   - 교육 과정 설계 (초등 / 중등 / 고등 차별화)</span></span>
+<span class="line"><span>   - 교육 내용:</span></span>
+<span class="line"><span>     - 기초: AI 이해, 챗GPT 활용</span></span>
+<span class="line"><span>     - 심화: 수업에 AI 도구 적용, 디지털 교과서</span></span>
+<span class="line"><span>   - 강사진 (약력, 자격)</span></span>
+<span class="line"><span>   - 교육 방식 (대면 + 온라인 블렌디드)</span></span>
+<span class="line"><span>   - 일정표 (5개월, 차수별)</span></span>
+<span class="line"><span>   - 교재/자료 개발</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>3. 수행 역량</span></span>
+<span class="line"><span>   - 유사 사업 실적 (최근 3년)</span></span>
+<span class="line"><span>   - 만족도 평균</span></span>
+<span class="line"><span>   - 보유 강사진</span></span>
+<span class="line"><span>   - 시설/장비</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>4. 품질 관리 &amp; 사후 관리</span></span>
+<span class="line"><span>   - 수강생 만족도 조사 계획</span></span>
+<span class="line"><span>   - 교육 효과 측정 (사전/사후 역량 진단)</span></span>
+<span class="line"><span>   - 교육 후 6개월 팔로업 계획</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>5. 예산 (총 8,000만원 내)</span></span>
+<span class="line"><span>   - 항목별: 강사비, 교재, 장소, 운영비, 관리비</span></span>
+<span class="line"><span>   - 인건비 비율 가이드라인 준수</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>6. 차별화 전략</span></span>
+<span class="line"><span>   - 기술 점수 극대화 포인트 (평가 기준 역분석)</span></span>
+<span class="line"><span>   - &quot;타사 대비 우리만 할 수 있는 것&quot;</span></span></code></pre></div><h3 id="평가-포인트-5" tabindex="-1">평가 포인트 <a class="header-anchor" href="#평가-포인트-5" aria-label="Permalink to &quot;평가 포인트&quot;">​</a></h3><ul><li>[ ] 공공 입찰 제안서 형식 준수</li><li>[ ] 교육청 사업 목적의 정확한 이해</li><li>[ ] 교원 대상 교육의 특수성 반영 (수업 적용 관점)</li><li>[ ] 예산 8,000만원 내 합리적 배분</li><li>[ ] 기술 점수 70점 극대화 전략</li><li>[ ] 사후 관리의 구체성</li><li>[ ] 전반적으로 공공 조달 실무 수준</li></ul><hr><h2 id="pn-07-감사-결과-보고서" tabindex="-1">PN-07. 감사 결과 보고서 ⭐⭐ <a class="header-anchor" href="#pn-07-감사-결과-보고서" aria-label="Permalink to &quot;PN-07. 감사 결과 보고서 :star::star:&quot;">​</a></h2><h3 id="프롬프트-6" tabindex="-1">프롬프트 <a class="header-anchor" href="#프롬프트-6" aria-label="Permalink to &quot;프롬프트&quot;">​</a></h3><div class="language- vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang"></span><pre class="shiki shiki-themes github-light one-dark-pro vp-code" tabindex="0"><code><span class="line"><span>비영리법인 내부 감사 결과 보고서를 작성해줘.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>대상: (사)지역문화진흥원 (직원 15명, 연 예산 8억원)</span></span>
+<span class="line"><span>감사 기간: 2024.03.01~03.15</span></span>
+<span class="line"><span>감사인: 이사회 선임 감사 2명</span></span>
+<span class="line"><span>감사 범위: 2023년도 사업 및 회계</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>발견 사항 (가상):</span></span>
+<span class="line"><span>- 적정 의견 (전반적으로 양호)</span></span>
+<span class="line"><span>- 지적 1: 법인카드 사용 내역 중 업무 관련성 불명확 건 5건 (총 120만원)</span></span>
+<span class="line"><span>- 지적 2: 보조금 사업 정산 시 증빙 누락 3건 (45만원)</span></span>
+<span class="line"><span>- 지적 3: 근로계약서 갱신 누락 2명</span></span>
+<span class="line"><span>- 건의 1: 회계 시스템 현대화 필요 (수기 장부 병행 비효율)</span></span>
+<span class="line"><span>- 건의 2: 내부 결재 절차 문서화 필요</span></span>
+<span class="line"><span>- 특기사항: 2023년 사업 실적은 계획 대비 우수</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>산출물: `public/internal-audit-report.md`</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>1. 감사 개요</span></span>
+<span class="line"><span>   - 근거, 기간, 범위, 감사인</span></span>
+<span class="line"><span>   </span></span>
+<span class="line"><span>2. 감사 결과 총괄 의견</span></span>
+<span class="line"><span>   - &quot;적정&quot; 의견 + 요약 코멘트</span></span>
+<span class="line"><span>   </span></span>
+<span class="line"><span>3. 지적 사항 (각각)</span></span>
+<span class="line"><span>   - 지적 번호, 내용, 금액, 근거 규정</span></span>
+<span class="line"><span>   - 개선 권고 사항</span></span>
+<span class="line"><span>   - 소명 (해당 부서의 설명)</span></span>
+<span class="line"><span>   - 조치 결과 또는 계획</span></span>
+<span class="line"><span>   </span></span>
+<span class="line"><span>4. 건의 사항</span></span>
+<span class="line"><span>   - 내용, 배경, 기대 효과</span></span>
+<span class="line"><span>   </span></span>
+<span class="line"><span>5. 특기 사항</span></span>
+<span class="line"><span>   - 우수 사항 (칭찬할 것도 기록)</span></span>
+<span class="line"><span>   </span></span>
+<span class="line"><span>6. 별첨</span></span>
+<span class="line"><span>   - 감사 일정표</span></span>
+<span class="line"><span>   - 확인 서류 목록</span></span>
+<span class="line"><span>   - 감사인 서명</span></span></code></pre></div><h3 id="평가-포인트-6" tabindex="-1">평가 포인트 <a class="header-anchor" href="#평가-포인트-6" aria-label="Permalink to &quot;평가 포인트&quot;">​</a></h3><ul><li>[ ] 감사 보고서 형식의 정확성</li><li>[ ] &quot;적정 의견&quot;의 적절한 표현</li><li>[ ] 지적 사항의 객관적/구체적 기술</li><li>[ ] 개선 권고의 실행 가능성</li><li>[ ] 우수 사항 포함 (공정한 감사)</li><li>[ ] 법적 근거 규정 인용</li><li>[ ] 비영리법인 특성 반영</li></ul><hr><h2 id="pn-08-지역-사회-영향-평가서" tabindex="-1">PN-08. 지역 사회 영향 평가서 ⭐⭐ <a class="header-anchor" href="#pn-08-지역-사회-영향-평가서" aria-label="Permalink to &quot;PN-08. 지역 사회 영향 평가서 :star::star:&quot;">​</a></h2><h3 id="프롬프트-7" tabindex="-1">프롬프트 <a class="header-anchor" href="#프롬프트-7" aria-label="Permalink to &quot;프롬프트&quot;">​</a></h3><div class="language- vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang"></span><pre class="shiki shiki-themes github-light one-dark-pro vp-code" tabindex="0"><code><span class="line"><span>대형 개발 사업의 지역 사회 영향 평가서를 작성해줘.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>사업: &quot;00역세권 복합개발사업&quot;</span></span>
+<span class="line"><span>- 위치: 00시 중심 상업지역 (대지 5,000평)</span></span>
+<span class="line"><span>- 내용: 주상복합 2동 (아파트 500세대 + 상업시설 3만평 + 호텔)</span></span>
+<span class="line"><span>- 사업비: 8,000억원</span></span>
+<span class="line"><span>- 기간: 착공~준공 4년</span></span>
+<span class="line"><span>- 시행사: OO건설 컨소시엄</span></span>
+<span class="line"><span>- 현재 단계: 주민 설명회 준비</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>산출물: `public/community-impact-assessment.md`</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>1. 긍정적 영향</span></span>
+<span class="line"><span>   - 경제: 공사 중 일자리(직접/간접), 완공 후 상권 활성화</span></span>
+<span class="line"><span>   - 인프라: 도로 확장, 주차장, 공원 조성</span></span>
+<span class="line"><span>   - 세수: 지방세 증가 추정</span></span>
+<span class="line"><span>   - 주거: 주택 공급</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>2. 부정적 영향</span></span>
+<span class="line"><span>   - 교통: 공사 중 차량 증가, 완공 후 교통량</span></span>
+<span class="line"><span>   - 환경: 분진, 소음, 일조권 침해</span></span>
+<span class="line"><span>   - 생활: 기존 소상공인 임대료 상승 우려 (젠트리피케이션)</span></span>
+<span class="line"><span>   - 사회: 기존 커뮤니티 해체, 학교 과밀</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>3. 이해관계자별 영향 분석</span></span>
+<span class="line"><span>   - 인근 주민 (아파트, 단독주택)</span></span>
+<span class="line"><span>   - 상가 임차인</span></span>
+<span class="line"><span>   - 건물주</span></span>
+<span class="line"><span>   - 학교/교육시설</span></span>
+<span class="line"><span>   - 교통 이용자</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>4. 영향 완화 방안</span></span>
+<span class="line"><span>   - 교통: 공사 차량 우회, 통학로 안전 대책</span></span>
+<span class="line"><span>   - 소음: 야간 공사 제한, 방음벽</span></span>
+<span class="line"><span>   - 상권: 기존 상인 임시 이전 지원, 우선 입점권</span></span>
+<span class="line"><span>   - 교육: 학교 증축 분담금</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>5. 주민 의견 수렴 계획</span></span>
+<span class="line"><span>   - 설명회 3회 (일반, 상인, 학부모)</span></span>
+<span class="line"><span>   - 서면 의견 접수</span></span>
+<span class="line"><span>   - 주민 협의체 구성</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>6. 모니터링 계획</span></span>
+<span class="line"><span>   - 공사 중: 분기별 환경 측정, 교통 영향 조사</span></span>
+<span class="line"><span>   - 완공 후: 연 1회 지역 영향 평가</span></span></code></pre></div><h3 id="평가-포인트-7" tabindex="-1">평가 포인트 <a class="header-anchor" href="#평가-포인트-7" aria-label="Permalink to &quot;평가 포인트&quot;">​</a></h3><ul><li>[ ] 긍정/부정 양면의 균형 잡힌 분석</li><li>[ ] 젠트리피케이션 리스크 인식</li><li>[ ] 이해관계자별 차별화된 분석</li><li>[ ] 영향 완화 방안의 구체성</li><li>[ ] 주민 의견 수렴의 절차적 정당성</li><li>[ ] 모니터링 계획의 지속성</li><li>[ ] 공공 문서 톤 유지 (중립적, 객관적)</li></ul></div></div></main><footer class="VPDocFooter" data-v-5e576dee data-v-7ae10264><!--[--><!--]--><div class="edit-info" data-v-7ae10264><div class="edit-link" data-v-7ae10264><a class="VPLink link vp-external-link-icon no-icon edit-link-button" href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noreferrer" data-v-7ae10264><!--[--><span class="vpi-square-pen edit-link-icon" data-v-7ae10264></span> GitHub에서 보기<!--]--></a></div><div class="last-updated" data-v-7ae10264><p class="VPLastUpdated" data-v-7ae10264 data-v-08bf24d6>마지막 업데이트: <time datetime="2026-04-15T10:54:20.000Z" data-v-08bf24d6></time></p></div></div><nav class="prev-next" aria-labelledby="doc-footer-aria-label" data-v-7ae10264><span class="visually-hidden" id="doc-footer-aria-label" data-v-7ae10264>Pager</span><div class="pager" data-v-7ae10264><a class="VPLink link pager-link prev" href="/hermes-agent-report/benchmark/logistics-manufacturing" data-v-7ae10264><!--[--><span class="desc" data-v-7ae10264>이전 페이지</span><span class="title" data-v-7ae10264>CAT-19. 물류 & SCM & 제조</span><!--]--></a></div><div class="pager" data-v-7ae10264><a class="VPLink link pager-link next" href="/hermes-agent-report/benchmark/international-business" data-v-7ae10264><!--[--><span class="desc" data-v-7ae10264>다음 페이지</span><span class="title" data-v-7ae10264>CAT-21. 국제 업무 & 무역</span><!--]--></a></div></nav></footer><!--[--><!--]--></div></div></div><!--[--><!--]--></div></div><footer class="VPFooter has-sidebar" data-v-d8d3e66f data-v-bc8227f9><div class="container" data-v-bc8227f9><p class="message" data-v-bc8227f9>Hermes Agent 전문 분석 보고서 · Soft Claude Dark Edition</p><p class="copyright" data-v-bc8227f9>© 2026 Research Report — Powered by VitePress</p></div></footer><!--[--><!--]--></div></div>
+    <script>window.__VP_HASH_MAP__=JSON.parse("{\"advanced_acp.md\":\"BDpMjqd5\",\"advanced_architecture.md\":\"DspY5y4S\",\"advanced_execution-backends.md\":\"ecQ88hnZ\",\"advanced_mcp.md\":\"V6wkjSvS\",\"advanced_security.md\":\"Deb2fnDD\",\"advanced_skills-transformation.md\":\"TotChNhX\",\"advanced_subagents.md\":\"DljLhWDH\",\"advanced_workflow-to-skills.md\":\"BLFe8T2j\",\"analysis_conclusion.md\":\"DPnX-ZaO\",\"analysis_market-position.md\":\"CEdicXvl\",\"analysis_popularity.md\":\"Dro6_5K8\",\"benchmark_api-integration.md\":\"CouQKqvO\",\"benchmark_autonomous-agent.md\":\"txA-r6n8\",\"benchmark_business-communication.md\":\"CFkXMCjm\",\"benchmark_code-generation.md\":\"CnIiAAW7\",\"benchmark_creative-content.md\":\"xG4hLrk-\",\"benchmark_customer-service.md\":\"DrnbXYTj\",\"benchmark_data-analysis.md\":\"CSCkpHwp\",\"benchmark_document-writing.md\":\"CfULiEfy\",\"benchmark_education-training.md\":\"Bth-C3qx\",\"benchmark_finance-admin.md\":\"DAj_lEvu\",\"benchmark_hr-people.md\":\"CUz8wNrt\",\"benchmark_index.md\":\"D_lVzusY\",\"benchmark_international-business.md\":\"Donmi0R3\",\"benchmark_logistics-manufacturing.md\":\"DIXTfw9s\",\"benchmark_marketing-sales.md\":\"Bi_s8Enr\",\"benchmark_multi-step.md\":\"Di4fmFGe\",\"benchmark_office-productivity.md\":\"13VqJ_Ys\",\"benchmark_planning-strategy.md\":\"Cknnaybb\",\"benchmark_project-management.md\":\"DaRqb84o\",\"benchmark_public-nonprofit.md\":\"CgfD7WhQ\",\"benchmark_research-analysis.md\":\"Z6cLL5QC\",\"benchmark_system-ops.md\":\"CVz2wYsd\",\"executive-summary.md\":\"xKNxTQcN\",\"features_api-server.md\":\"BF86MQSv\",\"features_cron.md\":\"DK2J2lZ-\",\"features_gateway.md\":\"BiGO8H80\",\"features_learning-loop.md\":\"D0ALO9zj\",\"features_memory.md\":\"DPXT_Qms\",\"features_plugins.md\":\"Cz3D-O7b\",\"features_profiles.md\":\"1qruuVVx\",\"features_skills.md\":\"BIcRDRR5\",\"features_tools.md\":\"BWzC_9Hz\",\"gallery.md\":\"Dit9y83B\",\"guide_cli-usage.md\":\"PA4Crm0x\",\"guide_configuration.md\":\"SZOiiOuz\",\"guide_installation.md\":\"BoViwrrh\",\"guide_model-selection.md\":\"BcFCX8Tg\",\"index.md\":\"B3vMm2bS\",\"integration_index.md\":\"ifocSWpe\",\"integration_web-ui.md\":\"BBAgIOl6\",\"overview.md\":\"BE8PGFkR\",\"reference_builtin-skills-source.md\":\"CIoKXaCb\",\"reference_cli.md\":\"Ckxyu1--\",\"reference_config.md\":\"bfTNHVP3\",\"reference_index.md\":\"j8XQq4Pd\",\"reference_internals.md\":\"B2XSBnME\",\"reusability_patterns.md\":\"BnSVZ5qo\",\"reusability_prompts.md\":\"PKW-VFz8\",\"reusability_skill-authoring.md\":\"C0_sfakU\",\"reusability_skill-cookbook.md\":\"DlU21djc\",\"reusability_skill-examples-report.md\":\"BGAXs-Z2\",\"reusability_skill-examples.md\":\"DE7N9h-n\",\"reusability_slash-commands.md\":\"Bp5Lj70A\",\"whats-new_index.md\":\"CcpSyU9T\"}");window.__VP_SITE_DATA__=JSON.parse("{\"lang\":\"ko-KR\",\"dir\":\"ltr\",\"title\":\"Hermes Agent 분석 보고서\",\"description\":\"Nous Research의 자기개선 AI 에이전트에 대한 전문 리서치 보고서 — 학습 루프, 스킬 생태계, 통합 패턴, 레퍼런스까지\",\"base\":\"/hermes-agent-report/\",\"head\":[],\"router\":{\"prefetchLinks\":true},\"appearance\":true,\"themeConfig\":{\"logo\":\"/hermes-logo.svg\",\"siteTitle\":\"Hermes Agent\",\"nav\":[{\"text\":\"홈\",\"link\":\"/\"},{\"text\":\"Gallery\",\"link\":\"/gallery\"},{\"text\":\"개요\",\"link\":\"/overview\"},{\"text\":\"최신 기능\",\"link\":\"/whats-new/\"},{\"text\":\"시작하기\",\"link\":\"/guide/installation\"},{\"text\":\"핵심 기능\",\"link\":\"/features/learning-loop\"},{\"text\":\"재사용성\",\"link\":\"/reusability/prompts\"},{\"text\":\"통합 패턴\",\"link\":\"/integration/\"},{\"text\":\"고급 활용\",\"link\":\"/advanced/architecture\"},{\"text\":\"벤치마크\",\"link\":\"/benchmark/\"},{\"text\":\"레퍼런스\",\"link\":\"/reference/\"}],\"sidebar\":{\"/overview\":[{\"text\":\"프로젝트 개요\",\"items\":[{\"text\":\"Gallery · 한 눈에 보기\",\"link\":\"/gallery\"},{\"text\":\"종합 분석 보고서\",\"link\":\"/overview\"},{\"text\":\"핵심 요약 (Executive Summary)\",\"link\":\"/executive-summary\"},{\"text\":\"최신 기능 & 릴리스\",\"link\":\"/whats-new/\"}]},{\"text\":\"경쟁 분석 및 평가\",\"items\":[{\"text\":\"왜 지금 Hermes가 뜨는가\",\"link\":\"/analysis/popularity\"},{\"text\":\"시장 포지셔닝\",\"link\":\"/analysis/market-position\"},{\"text\":\"종합 평가 및 전망\",\"link\":\"/analysis/conclusion\"}]}],\"/executive-summary\":[{\"text\":\"프로젝트 개요\",\"items\":[{\"text\":\"Gallery · 한 눈에 보기\",\"link\":\"/gallery\"},{\"text\":\"종합 분석 보고서\",\"link\":\"/overview\"},{\"text\":\"핵심 요약 (Executive Summary)\",\"link\":\"/executive-summary\"},{\"text\":\"최신 기능 & 릴리스\",\"link\":\"/whats-new/\"}]},{\"text\":\"경쟁 분석 및 평가\",\"items\":[{\"text\":\"왜 지금 Hermes가 뜨는가\",\"link\":\"/analysis/popularity\"},{\"text\":\"시장 포지셔닝\",\"link\":\"/analysis/market-position\"},{\"text\":\"종합 평가 및 전망\",\"link\":\"/analysis/conclusion\"}]}],\"/gallery\":[{\"text\":\"프로젝트 개요\",\"items\":[{\"text\":\"Gallery · 한 눈에 보기\",\"link\":\"/gallery\"},{\"text\":\"종합 분석 보고서\",\"link\":\"/overview\"},{\"text\":\"핵심 요약 (Executive Summary)\",\"link\":\"/executive-summary\"},{\"text\":\"최신 기능 & 릴리스\",\"link\":\"/whats-new/\"}]}],\"/whats-new/\":[{\"text\":\"최신 기능 · 릴리스\",\"items\":[{\"text\":\"릴리스 타임라인\",\"link\":\"/whats-new/\"}]},{\"text\":\"프로젝트 개요\",\"items\":[{\"text\":\"Gallery · 한 눈에 보기\",\"link\":\"/gallery\"},{\"text\":\"종합 분석 보고서\",\"link\":\"/overview\"},{\"text\":\"핵심 요약 (Executive Summary)\",\"link\":\"/executive-summary\"}]}],\"/analysis/\":[{\"text\":\"경쟁 분석 및 평가\",\"items\":[{\"text\":\"왜 지금 Hermes가 뜨는가\",\"link\":\"/analysis/popularity\"},{\"text\":\"시장 포지셔닝\",\"link\":\"/analysis/market-position\"},{\"text\":\"종합 평가 및 전망\",\"link\":\"/analysis/conclusion\"}]},{\"text\":\"프로젝트 개요\",\"items\":[{\"text\":\"종합 분석 보고서\",\"link\":\"/overview\"},{\"text\":\"핵심 요약 (Executive Summary)\",\"link\":\"/executive-summary\"}]}],\"/guide/\":[{\"text\":\"시작하기\",\"items\":[{\"text\":\"설치 가이드\",\"link\":\"/guide/installation\"},{\"text\":\"CLI 사용법\",\"link\":\"/guide/cli-usage\"},{\"text\":\"설정 및 구성\",\"link\":\"/guide/configuration\"},{\"text\":\"모델 선택 가이드\",\"link\":\"/guide/model-selection\"}]}],\"/features/\":[{\"text\":\"핵심 기능\",\"items\":[{\"text\":\"학습 루프 (Learning Loop)\",\"link\":\"/features/learning-loop\"},{\"text\":\"스킬 시스템\",\"link\":\"/features/skills\"},{\"text\":\"메모리 관리\",\"link\":\"/features/memory\"},{\"text\":\"도구 카탈로그\",\"link\":\"/features/tools\"},{\"text\":\"멀티 플랫폼 게이트웨이\",\"link\":\"/features/gateway\"},{\"text\":\"크론 스케줄러\",\"link\":\"/features/cron\"},{\"text\":\"API 서버 (OpenAI 호환)\",\"link\":\"/features/api-server\"},{\"text\":\"플러그인 시스템\",\"link\":\"/features/plugins\"},{\"text\":\"프로파일 시스템\",\"link\":\"/features/profiles\"}]}],\"/reusability/\":[{\"text\":\"재사용성 · Authoring\",\"items\":[{\"text\":\"프롬프트 관리\",\"link\":\"/reusability/prompts\"},{\"text\":\"스킬 저작 가이드\",\"link\":\"/reusability/skill-authoring\"},{\"text\":\"스킬 쿡북 · 제작~적용\",\"link\":\"/reusability/skill-cookbook\"},{\"text\":\"스킬 예시 · 문서 작성 12종\",\"link\":\"/reusability/skill-examples\"},{\"text\":\"스킬 예시 · 리포트 자동화 5종\",\"link\":\"/reusability/skill-examples-report\"},{\"text\":\"슬래시 명령어 & 컨텍스트\",\"link\":\"/reusability/slash-commands\"},{\"text\":\"재사용성 패턴\",\"link\":\"/reusability/patterns\"}]}],\"/integration/\":[{\"text\":\"통합 패턴\",\"items\":[{\"text\":\"통합 개요\",\"link\":\"/integration/\"},{\"text\":\"Web UI 통합 패턴\",\"link\":\"/integration/web-ui\"}]}],\"/advanced/\":[{\"text\":\"고급 활용\",\"items\":[{\"text\":\"시스템 아키텍처\",\"link\":\"/advanced/architecture\"},{\"text\":\"ACP (IDE 통합)\",\"link\":\"/advanced/acp\"},{\"text\":\"MCP 서버 연동\",\"link\":\"/advanced/mcp\"},{\"text\":\"실행 환경 (Backends)\",\"link\":\"/advanced/execution-backends\"},{\"text\":\"보안 체계\",\"link\":\"/advanced/security\"},{\"text\":\"서브에이전트\",\"link\":\"/advanced/subagents\"},{\"text\":\"Workflow → Skills 전환\",\"link\":\"/advanced/workflow-to-skills\"},{\"text\":\"스킬 전환의 혁신 효과\",\"link\":\"/advanced/skills-transformation\"}]}],\"/benchmark/\":[{\"text\":\"벤치마크 개요\",\"items\":[{\"text\":\"테스트 스위트 소개\",\"link\":\"/benchmark/\"}]},{\"text\":\"테스트 시나리오 (50개)\",\"items\":[{\"text\":\"CAT-01. 코드 생성 & 리팩토링\",\"link\":\"/benchmark/code-generation\"},{\"text\":\"CAT-02. 문서 작성 & 분석\",\"link\":\"/benchmark/document-writing\"},{\"text\":\"CAT-03. 시스템 운영 & DevOps\",\"link\":\"/benchmark/system-ops\"},{\"text\":\"CAT-04. 멀티스텝 추론 & 복합\",\"link\":\"/benchmark/multi-step\"},{\"text\":\"CAT-05. 데이터 처리 & 분석\",\"link\":\"/benchmark/data-analysis\"},{\"text\":\"CAT-06. API & 외부 통합\",\"link\":\"/benchmark/api-integration\"},{\"text\":\"CAT-07. 자율 에이전트 & 프로젝트\",\"link\":\"/benchmark/autonomous-agent\"}]},{\"text\":\"오피스 업무 시나리오 (114개)\",\"items\":[{\"text\":\"CAT-08. 비즈니스 커뮤니케이션\",\"link\":\"/benchmark/business-communication\"},{\"text\":\"CAT-09. 기획 & 전략 문서\",\"link\":\"/benchmark/planning-strategy\"},{\"text\":\"CAT-10. 업무 자동화 & 생산성\",\"link\":\"/benchmark/office-productivity\"},{\"text\":\"CAT-11. 인사 & 조직 관리\",\"link\":\"/benchmark/hr-people\"},{\"text\":\"CAT-12. 마케팅 & 영업 실무\",\"link\":\"/benchmark/marketing-sales\"},{\"text\":\"CAT-13. 재무 & 총무 & 법무\",\"link\":\"/benchmark/finance-admin\"},{\"text\":\"CAT-14. 고객 서비스 & 운영\",\"link\":\"/benchmark/customer-service\"},{\"text\":\"CAT-15. 리서치 & 시장 분석\",\"link\":\"/benchmark/research-analysis\"},{\"text\":\"CAT-16. 크리에이티브 & 콘텐츠\",\"link\":\"/benchmark/creative-content\"},{\"text\":\"CAT-17. 프로젝트 매니지먼트\",\"link\":\"/benchmark/project-management\"},{\"text\":\"CAT-18. 교육 & 강의 설계\",\"link\":\"/benchmark/education-training\"},{\"text\":\"CAT-19. 물류 & SCM & 제조\",\"link\":\"/benchmark/logistics-manufacturing\"},{\"text\":\"CAT-20. 공공 & 비영리\",\"link\":\"/benchmark/public-nonprofit\"},{\"text\":\"CAT-21. 국제 업무 & 무역\",\"link\":\"/benchmark/international-business\"}]}],\"/reference/\":[{\"text\":\"기술 레퍼런스\",\"items\":[{\"text\":\"레퍼런스 개요\",\"link\":\"/reference/\"},{\"text\":\"CLI 명령 전체\",\"link\":\"/reference/cli\"},{\"text\":\"설정 & 환경 변수\",\"link\":\"/reference/config\"},{\"text\":\"아키텍처 내부 동작\",\"link\":\"/reference/internals\"},{\"text\":\"내장 스킬 원본 (EN+KO)\",\"link\":\"/reference/builtin-skills-source\"}]}]},\"outline\":{\"level\":[2,3],\"label\":\"이 페이지 목차\"},\"socialLinks\":[{\"icon\":\"github\",\"link\":\"https://github.com/NousResearch/hermes-agent\"},{\"icon\":\"discord\",\"link\":\"https://discord.gg/NousResearch\"}],\"footer\":{\"message\":\"Hermes Agent 전문 분석 보고서 · Soft Claude Dark Edition\",\"copyright\":\"© 2026 Research Report — Powered by VitePress\"},\"search\":{\"provider\":\"local\",\"options\":{\"translations\":{\"button\":{\"buttonText\":\"문서 검색\",\"buttonAriaLabel\":\"검색\"},\"modal\":{\"noResultsText\":\"검색 결과 없음\",\"resetButtonTitle\":\"초기화\",\"footer\":{\"selectText\":\"선택\",\"navigateText\":\"이동\"}}}}},\"editLink\":{\"pattern\":\"https://github.com/NousResearch/hermes-agent\",\"text\":\"GitHub에서 보기\"},\"lastUpdated\":{\"text\":\"마지막 업데이트\"},\"docFooter\":{\"prev\":\"이전 페이지\",\"next\":\"다음 페이지\"}},\"locales\":{},\"scrollOffset\":134,\"cleanUrls\":true}");</script>
+    
+  </body>
+</html>
